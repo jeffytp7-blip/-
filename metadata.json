@@ -1,0 +1,7 @@
+{
+  "name": "Smart Expense Tracker AI",
+  "description": "A sophisticated income and expense tracker that uses Gemini AI to scan receipts, categorize transactions, and detect duplicate uploads automatically.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
